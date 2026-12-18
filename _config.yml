@@ -15,9 +15,6 @@ google_analytics: "G-EMB5R38212"
 include:
   - _pages
 
-header_pages:
-  - _pages/about.md
-
 defaults:
   - scope:
       path: ""
