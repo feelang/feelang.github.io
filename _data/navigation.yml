@@ -1,7 +1,9 @@
 main:
-  - title: "Business"
-    url: https://feelang.github.io/business-thinking/
-  - title: "Kepsakes"
+  - title: "Startup Journal"
+    url: /startup-journal/
+  - title: "Business Learning"
+    url: /business-learning/
+  - title: "Kepsakes from Japan"
     url: https://feelang.github.io/kepsakes-from-japan/
   - title: "Reading"
     url: https://github.com/feelang/feelang/issues
