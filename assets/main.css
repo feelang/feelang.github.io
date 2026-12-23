@@ -122,3 +122,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
   .article-nav { grid-template-columns: 1fr; gap: 20px; }
   .article-nav a:last-child:not(:first-child) { text-align: left; }
 }
+/* Markdown reading checklists should display one marker per item. */
+.prose .task-list { list-style: none; padding-left: 0; }
+.prose .task-list-item { padding-left: 1.6em; position: relative; margin-bottom: .35em; }
+.prose .task-list-item-checkbox { position: absolute; left: 0; top: .65em; margin: 0; width: 1em; height: 1em; accent-color: var(--accent); }
