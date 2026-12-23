@@ -3,9 +3,9 @@ main:
     url: /startup-journal/
   - title: "Business Learning"
     url: /business-learning/
-  - title: "Kepsakes from Japan"
-    url: https://feelang.github.io/kepsakes-from-japan/
+  - title: "Keepsakes from Japan"
+    url: /keepsakes-from-japan/
   - title: "Reading"
-    url: https://github.com/feelang/feelang/issues
+    url: /reading-notes/
   - title: "About"
     url: https://github.com/feelang
