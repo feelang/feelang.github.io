@@ -1,0 +1,41 @@
+---
+layout: default
+---
+<div class="home shell">
+  <section class="masthead" aria-labelledby="home-title">
+    <div class="masthead-main">
+      <p class="eyebrow"><span class="red-dot"></span> PERSONAL JOURNAL</p>
+      <h1 id="home-title">读书<span>、</span>写作<span>、</span>生活<span>。</span></h1>
+      <p class="masthead-description">{{ site.description | escape }}</p>
+    </div>
+    <div class="masthead-index" aria-label="文章统计">
+      <span class="index-label">ENTRIES / 文章</span>
+      <span class="index-number">{% if site.posts.size < 10 %}0{% endif %}{{ site.posts.size }}</span>
+    </div>
+  </section>
+
+  <section class="archive" aria-labelledby="archive-title">
+    <div class="archive-heading">
+      <h2 id="archive-title">文章</h2>
+      <span class="eyebrow">THE ARCHIVE</span>
+    </div>
+    {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+    {% for year in years %}
+    <section class="archive-year" aria-labelledby="year-{{ year.name }}">
+      <h3 id="year-{{ year.name }}" class="year-label">{{ year.name }}<span>{{ year.items.size }} 篇</span></h3>
+      <ul class="entry-list">
+        {% for post in year.items %}
+        <li>
+          <a class="entry" href="{{ post.url | relative_url }}">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%m.%d' }}</time>
+            <span class="entry-title">{{ post.title | escape }}</span>
+            <span class="entry-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </section>
+  {{ content }}
+</div>

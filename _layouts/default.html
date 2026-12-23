@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'zh-CN' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+  {% feed_meta %}
+  {% if jekyll.environment == 'production' and site.google_analytics %}
+    {% include google-analytics.html %}
+  {% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#content">跳至正文</a>
+  {% include header.html %}
+  <main id="content" class="site-main">{{ content }}</main>
+  <footer class="site-footer shell">
+    <span>© {{ site.time | date: '%Y' }} {{ site.title | escape }}</span>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

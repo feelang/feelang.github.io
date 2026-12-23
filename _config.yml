@@ -37,7 +37,6 @@ defaults:
       render_with_liquid: false
 
 # Build settings
-theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

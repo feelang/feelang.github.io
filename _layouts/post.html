@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="reading">
+  <header class="article-header">
+    <a class="back-link" href="{{ '/' | relative_url }}">← 全部文章</a>
+    <p class="eyebrow article-date"><span class="red-dot"></span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time></p>
+    <h1>{{ page.title | escape }}</h1>
+    <div class="article-rule"></div>
+  </header>
+  <div class="prose">{{ content }}</div>
+  <div class="article-end" aria-hidden="true">◆</div>
+  {% if page.previous or page.next %}
+  <nav class="article-nav" aria-label="相邻文章">
+    {% if page.previous %}
+    <a href="{{ page.previous.url | relative_url }}"><span>← 较早一篇</span>{{ page.previous.title | escape }}</a>
+    {% endif %}
+    {% if page.next %}
+    <a href="{{ page.next.url | relative_url }}"><span>较新一篇 →</span>{{ page.next.title | escape }}</a>
+    {% endif %}
+  </nav>
+  {% endif %}
+</article>
